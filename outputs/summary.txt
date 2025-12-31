@@ -1,0 +1,43 @@
+SALES ANALYSIS – ONE PAGE SUMMARY
+=============================================
+
+KEY PERFORMANCE INDICATORS (KPIs)
+Total Revenue: $12,642,501.91
+Average Order Value (AOV): $504.99
+
+TOP REGIONS BY REVENUE
+- Central: $2,822,302.52
+- South: $1,600,907.04
+- North: $1,248,165.60
+- Oceania: $1,100,184.61
+- Southeast Asia: $884,423.17
+- North Asia: $848,309.78
+- EMEA: $806,161.31
+- Africa: $783,773.21
+- Central Asia: $752,826.57
+- West: $725,457.82
+- East: $678,781.24
+- Caribbean: $324,280.86
+- Canada: $66,928.17
+
+TOP 10 PRODUCTS BY REVENUE
+- TEC-CO-10004722: $61,599.82
+- TEC-PH-10004664: $30,041.55
+- OFF-BI-10003527: $27,453.38
+- TEC-MA-10002412: $22,638.48
+- TEC-PH-10004823: $22,262.10
+- FUR-CH-10002024: $21,870.58
+- FUR-CH-10000027: $21,329.73
+- OFF-AP-10004512: $21,147.08
+- FUR-TA-10001889: $20,730.76
+- OFF-BI-10001359: $19,823.48
+
+KEY INSIGHTS
+- Sales exhibit clear seasonal trends.
+- A limited number of products drive the majority of revenue.
+- Certain regions consistently outperform others.
+
+BUSINESS RECOMMENDATIONS
+- Focus promotions on high-performing products.
+- Plan inventory based on seasonal demand.
+- Expand presence in top-performing regions.
